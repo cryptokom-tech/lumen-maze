@@ -1,0 +1,28 @@
+/* Lumen Maze — page chrome around the canvas. The game itself draws on canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b0e1d;
+  color: #f4f1de;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px 10px 20px;
+  text-align: center;
+}
+canvas {
+  display: block;
+  width: 960px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid #2e3766;
+  border-radius: 12px;
+  background: #0b0e1d;
+  cursor: pointer;
+}
+.help { color: #9aa3c7; font-size: 14px; line-height: 1.5; margin: 12px 0 4px; }
+.help b { color: #ffd166; }
+.credit { color: #6b7398; font-size: 12px; margin: 4px 0 0; }
